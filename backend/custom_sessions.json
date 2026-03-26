@@ -1,0 +1,470 @@
+{
+  "sessions": {
+    "NJ0A": {
+      "session_id": "NJ0A",
+      "title": "Brand Evaluation Questionnaire",
+      "overall_question": "How would you rate this company or brand overall?",
+      "brands": [
+        "Pepsi",
+        "Coke",
+        "MountainDew",
+        "Redbull"
+      ],
+      "attributes": [
+        "Taste",
+        "Price",
+        "Energy Effects",
+        "Coolness"
+      ],
+      "published_at": "2026-03-24T04:34:01.082423+00:00",
+      "responses": [
+        {
+          "response_id": 1,
+          "respondent_name": "Nik",
+          "submitted_at": "2026-03-24T04:36:11.210644+00:00",
+          "overall_ratings": {
+            "Pepsi": 8,
+            "Coke": 6,
+            "MountainDew": 6,
+            "Redbull": 7
+          },
+          "attribute_ratings": {
+            "Pepsi": {
+              "Taste": 6,
+              "Price": 5,
+              "Energy Effects": 4,
+              "Coolness": 7
+            },
+            "Coke": {
+              "Taste": 8,
+              "Price": 6,
+              "Energy Effects": 8,
+              "Coolness": 5
+            },
+            "MountainDew": {
+              "Taste": 6,
+              "Price": 6,
+              "Energy Effects": 5,
+              "Coolness": 4
+            },
+            "Redbull": {
+              "Taste": 6,
+              "Price": 6,
+              "Energy Effects": 5,
+              "Coolness": 5
+            }
+          }
+        },
+        {
+          "response_id": 2,
+          "respondent_name": "Aji",
+          "submitted_at": "2026-03-24T04:37:09.572853+00:00",
+          "overall_ratings": {
+            "Pepsi": 6,
+            "Coke": 4,
+            "MountainDew": 5,
+            "Redbull": 5
+          },
+          "attribute_ratings": {
+            "Pepsi": {
+              "Taste": 6,
+              "Price": 6,
+              "Energy Effects": 6,
+              "Coolness": 7
+            },
+            "Coke": {
+              "Taste": 6,
+              "Price": 7,
+              "Energy Effects": 5,
+              "Coolness": 7
+            },
+            "MountainDew": {
+              "Taste": 5,
+              "Price": 5,
+              "Energy Effects": 5,
+              "Coolness": 8
+            },
+            "Redbull": {
+              "Taste": 8,
+              "Price": 8,
+              "Energy Effects": 7,
+              "Coolness": 7
+            }
+          }
+        },
+        {
+          "response_id": 3,
+          "respondent_name": "",
+          "submitted_at": "2026-03-24T04:38:41.520562+00:00",
+          "overall_ratings": {
+            "Pepsi": 7,
+            "Coke": 5,
+            "MountainDew": 7,
+            "Redbull": 6
+          },
+          "attribute_ratings": {
+            "Pepsi": {
+              "Taste": 6,
+              "Price": 5,
+              "Energy Effects": 5,
+              "Coolness": 6
+            },
+            "Coke": {
+              "Taste": 5,
+              "Price": 8,
+              "Energy Effects": 9,
+              "Coolness": 8
+            },
+            "MountainDew": {
+              "Taste": 6,
+              "Price": 6,
+              "Energy Effects": 8,
+              "Coolness": 7
+            },
+            "Redbull": {
+              "Taste": 6,
+              "Price": 7,
+              "Energy Effects": 7,
+              "Coolness": 7
+            }
+          }
+        }
+      ]
+    },
+    "KS0Z": {
+      "session_id": "KS0Z",
+      "title": "Brand Evaluation Questionnaire",
+      "overall_question": "How would you rate this company or brand overall?",
+      "brands": [
+        "Pepsi",
+        "Coke"
+      ],
+      "attributes": [
+        "Taste",
+        "Price"
+      ],
+      "published_at": "2026-03-24T06:31:49.866488+00:00",
+      "responses": [
+        {
+          "response_id": 1,
+          "respondent_name": "NIk",
+          "submitted_at": "2026-03-24T06:34:57.468634+00:00",
+          "overall_ratings": {
+            "Pepsi": 5,
+            "Coke": 6
+          },
+          "attribute_ratings": {
+            "Pepsi": {
+              "Taste": 4,
+              "Price": 5
+            },
+            "Coke": {
+              "Taste": 6,
+              "Price": 6
+            }
+          }
+        }
+      ]
+    },
+    "CQN9": {
+      "session_id": "CQN9",
+      "title": "Brand Evaluation Questionnaire",
+      "overall_question": "How would you rate this company or brand overall?",
+      "brands": [
+        "Pepsi",
+        "Coke",
+        "Redbull"
+      ],
+      "attributes": [
+        "Taste",
+        "Price",
+        "Quality"
+      ],
+      "published_at": "2026-03-24T06:39:20.359252+00:00",
+      "responses": []
+    },
+    "OGVN": {
+      "session_id": "OGVN",
+      "title": "Brand Evaluation Questionnaire",
+      "overall_question": "How would you rate this company or brand overall?",
+      "brands": [
+        "Pepsi",
+        "Coke",
+        "Redbull"
+      ],
+      "attributes": [
+        "Taste",
+        "Price",
+        "Quality",
+        "Packaging",
+        "Availability"
+      ],
+      "published_at": "2026-03-24T06:39:57.545487+00:00",
+      "responses": [
+        {
+          "response_id": 1,
+          "respondent_name": "N",
+          "submitted_at": "2026-03-24T06:41:59.334517+00:00",
+          "overall_ratings": {
+            "Pepsi": 5,
+            "Coke": 5,
+            "Redbull": 8
+          },
+          "attribute_ratings": {
+            "Pepsi": {
+              "Taste": 4,
+              "Price": 8,
+              "Quality": 2,
+              "Packaging": 3,
+              "Availability": 9
+            },
+            "Coke": {
+              "Taste": 4,
+              "Price": 8,
+              "Quality": 1,
+              "Packaging": 4,
+              "Availability": 10
+            },
+            "Redbull": {
+              "Taste": 7,
+              "Price": 9,
+              "Quality": 6,
+              "Packaging": 7,
+              "Availability": 1
+            }
+          }
+        }
+      ]
+    },
+    "HV1O": {
+      "session_id": "HV1O",
+      "title": "Brand Evaluation Questionnaire",
+      "overall_question": "How would you rate this company or brand overall?",
+      "brands": [
+        "Pepsi",
+        "Coke",
+        "Redbull"
+      ],
+      "attributes": [
+        "Taste",
+        "Price",
+        "Variety"
+      ],
+      "published_at": "2026-03-25T05:37:22.696602+00:00",
+      "responses": [
+        {
+          "response_id": 1,
+          "respondent_name": "nik",
+          "submitted_at": "2026-03-25T05:38:04.231227+00:00",
+          "overall_ratings": {
+            "Pepsi": 1,
+            "Coke": 1,
+            "Redbull": 10
+          },
+          "attribute_ratings": {
+            "Pepsi": {
+              "Taste": 1,
+              "Price": 1,
+              "Variety": 1
+            },
+            "Coke": {
+              "Taste": 1,
+              "Price": 1,
+              "Variety": 1
+            },
+            "Redbull": {
+              "Taste": 10,
+              "Price": 10,
+              "Variety": 10
+            }
+          }
+        }
+      ]
+    },
+    "LVMK": {
+      "session_id": "LVMK",
+      "title": "Brand Evaluation Questionnaire",
+      "overall_question": "How would you rate this company or brand overall?",
+      "brands": [
+        "A",
+        "B",
+        "C"
+      ],
+      "attributes": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "published_at": "2026-03-25T05:51:40.810479+00:00",
+      "responses": [
+        {
+          "response_id": 1,
+          "respondent_name": "nik",
+          "submitted_at": "2026-03-25T05:52:15.440553+00:00",
+          "overall_ratings": {
+            "A": 3,
+            "B": 3,
+            "C": 9
+          },
+          "attribute_ratings": {
+            "A": {
+              "A1": 3,
+              "A2": 3,
+              "A3": 3
+            },
+            "B": {
+              "A1": 3,
+              "A2": 3,
+              "A3": 3
+            },
+            "C": {
+              "A1": 9,
+              "A2": 9,
+              "A3": 8
+            }
+          }
+        }
+      ]
+    },
+    "S7JZ": {
+      "session_id": "S7JZ",
+      "title": "Brand Evaluation Questionnaire",
+      "overall_question": "How would you rate this company or brand overall?",
+      "brands": [
+        "BrandA",
+        "BrandB",
+        "BrandC"
+      ],
+      "attributes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "published_at": "2026-03-25T06:01:42.460492+00:00",
+      "responses": [
+        {
+          "response_id": 1,
+          "respondent_name": "",
+          "submitted_at": "2026-03-25T06:02:54.257887+00:00",
+          "overall_ratings": {
+            "BrandA": 3,
+            "BrandB": 3,
+            "BrandC": 6
+          },
+          "attribute_ratings": {
+            "BrandA": {
+              "A1": 3,
+              "A2": 3,
+              "A3": 3,
+              "A4": 3
+            },
+            "BrandB": {
+              "A1": 3,
+              "A2": 3,
+              "A3": 3,
+              "A4": 3
+            },
+            "BrandC": {
+              "A1": 6,
+              "A2": 6,
+              "A3": 6,
+              "A4": 6
+            }
+          }
+        }
+      ]
+    },
+    "JB4V": {
+      "session_id": "JB4V",
+      "title": "Brand Evaluation Questionnaire",
+      "overall_question": "How would you rate this company or brand overall?",
+      "brands": [
+        "BrandA",
+        "BrandB",
+        "BrandC",
+        "BrandD"
+      ],
+      "attributes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "published_at": "2026-03-25T06:17:22.559528+00:00",
+      "responses": [
+        {
+          "response_id": 1,
+          "respondent_name": "",
+          "submitted_at": "2026-03-25T06:18:18.741316+00:00",
+          "overall_ratings": {
+            "BrandA": 3,
+            "BrandB": 3,
+            "BrandC": 6,
+            "BrandD": 8
+          },
+          "attribute_ratings": {
+            "BrandA": {
+              "A1": 3,
+              "A2": 3,
+              "A3": 3,
+              "A4": 3
+            },
+            "BrandB": {
+              "A1": 3,
+              "A2": 3,
+              "A3": 3,
+              "A4": 3
+            },
+            "BrandC": {
+              "A1": 6,
+              "A2": 6,
+              "A3": 6,
+              "A4": 6
+            },
+            "BrandD": {
+              "A1": 7,
+              "A2": 9,
+              "A3": 6,
+              "A4": 7
+            }
+          }
+        }
+      ]
+    },
+    "7IZI": {
+      "session_id": "7IZI",
+      "title": "Brand Evaluation Questionnaire",
+      "overall_question": "How would you rate this company or brand overall?",
+      "brands": [
+        "A",
+        "B",
+        "C"
+      ],
+      "attributes": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "published_at": "2026-03-26T05:05:40.304550+00:00",
+      "responses": []
+    },
+    "R5PC": {
+      "session_id": "R5PC",
+      "title": "Brand Evaluation Questionnaire",
+      "overall_question": "How would you rate this company or brand overall?",
+      "brands": [
+        "A",
+        "B",
+        "C"
+      ],
+      "attributes": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "published_at": "2026-03-26T05:06:57.951366+00:00",
+      "responses": []
+    }
+  }
+}

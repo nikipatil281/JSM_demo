@@ -1,0 +1,635 @@
+{
+  "brands": [
+    {
+      "name": "OfficeStore",
+      "dim1": -2.036433214117698,
+      "dim2": -1.3018728421545054,
+      "dim3": 0.18692743859265618,
+      "insight": "<b>Key Strengths:</b> Heavily associated with <b>'ServiceQuality'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'LowPrices'</b>.<br><br><b>Market Positioning:</b> It sits solidly between <b>'ServiceQuality'</b> and <b>'LargeChoice'</b>.<br>This natively signifies that it has successfully blended these two distinct market identities together.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'OfficeDept'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+    },
+    {
+      "name": "PaperFactory",
+      "dim1": -1.2600111450165077,
+      "dim2": 2.1960826864619962,
+      "dim3": -0.08042231441617309,
+      "insight": "<b>Key Strengths:</b> Heavily associated with <b>'LowPrices'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'Convenience'</b>.<br><br><b>Market Positioning:</b> It strictly orbits the <b>'LowPrices'</b> direction.<br>This isolates that specific attribute as its absolute core identity.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'OfficeStore'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+    },
+    {
+      "name": "OfficeDept",
+      "dim1": 0.6627998716366683,
+      "dim2": -1.253747947067764,
+      "dim3": -0.2840553033861232,
+      "insight": "<b>Key Strengths:</b> Heavily associated with <b>'Convenience'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'LowPrices'</b>.<br><br><b>Market Positioning:</b> It strictly orbits the <b>'Convenience'</b> direction.<br>This isolates that specific attribute as its absolute core identity.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'Supermarket'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+    },
+    {
+      "name": "Supermarket",
+      "dim1": 2.633644487497537,
+      "dim2": 0.3595381027602739,
+      "dim3": 0.17755017920964034,
+      "insight": "<b>Key Strengths:</b> Heavily associated with <b>'Convenience'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'LargeChoice'</b>.<br><br><b>Market Positioning:</b> It strictly orbits the <b>'Convenience'</b> direction.<br>This isolates that specific attribute as its absolute core identity.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'OfficeDept'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+    }
+  ],
+  "attributes": [
+    {
+      "name": "LargeChoice",
+      "dim1": -1.1945055390192523,
+      "dim2": -0.23555514710550532,
+      "dim3": -0.119737030993323,
+      "insight": "<b>What this arrow means:</b><br>This attribute moderately separates competitors. It's important, but doesn't completely define the market landscape on its own."
+    },
+    {
+      "name": "LowPrices",
+      "dim1": 0.41054146771178335,
+      "dim2": 1.0800073882434649,
+      "dim3": 0.029547892681495946,
+      "insight": "<b>What this arrow means:</b><br>This attribute moderately separates competitors. It's important, but doesn't completely define the market landscape on its own."
+    },
+    {
+      "name": "ServiceQuality",
+      "dim1": -0.742389130426305,
+      "dim2": -0.7363426544607146,
+      "dim3": 0.05765883204930525,
+      "insight": "<b>What this arrow means:</b><br>This attribute moderately separates competitors. It's important, but doesn't completely define the market landscape on its own."
+    },
+    {
+      "name": "ProductQuality",
+      "dim1": -0.17836313333603243,
+      "dim2": -0.39292396334222185,
+      "dim3": 0.17213565880237153,
+      "insight": "<b>What this arrow means:</b><br>This trait does not pull brands apart significantly. Most brands perform similarly on this attribute, meaning it's likely a standard industry expectation rather than a unique selling point."
+    },
+    {
+      "name": "Convenience",
+      "dim1": 1.4804331409189808,
+      "dim2": -0.9061508023548739,
+      "dim3": -0.05515226190929406,
+      "insight": "<b>What this arrow means:</b><br>This is a massive market differentiator. Brands positioned far along this arrow are heavily defined by this trait, while those on the opposite side are severely lacking it."
+    }
+  ],
+  "respondents": [
+    {
+      "id": "John",
+      "dim1": -0.7124410200194459,
+      "dim2": -0.40429508252390634,
+      "dim3": 0.12208296304615929,
+      "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>ServiceQuality</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>OfficeStore</b> over anything else."
+    },
+    {
+      "id": "Mika",
+      "dim1": -0.305663983246339,
+      "dim2": -0.35469382467106475,
+      "dim3": -1.788022924712897,
+      "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>LargeChoice</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>OfficeDept</b> over anything else."
+    },
+    {
+      "id": "Lorl",
+      "dim1": -0.2601103719406122,
+      "dim2": -0.4693497749025943,
+      "dim3": 0.5845523517000901,
+      "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>ProductQuality</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>OfficeStore</b> over anything else."
+    },
+    {
+      "id": "Mary",
+      "dim1": -0.20955384517722828,
+      "dim2": -0.6218960583117065,
+      "dim3": -1.2645120545358863,
+      "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>ServiceQuality</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>OfficeStore</b> over anything else."
+    },
+    {
+      "id": "Rajdeep",
+      "dim1": -0.23777388744394815,
+      "dim2": 0.6490604175128118,
+      "dim3": -3.4195970167670082,
+      "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>LargeChoice</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>PaperFactory</b> over anything else."
+    },
+    {
+      "id": "Antoine",
+      "dim1": -0.4067770367731067,
+      "dim2": -0.04960125785284128,
+      "dim3": 1.910105887759056,
+      "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>ProductQuality</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>OfficeStore</b> over anything else."
+    },
+    {
+      "id": "Yoshi",
+      "dim1": -0.15033053389434095,
+      "dim2": -0.19629207892432352,
+      "dim3": -3.004831303680931,
+      "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>LargeChoice</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>OfficeDept</b> over anything else."
+    },
+    {
+      "id": "Hubert",
+      "dim1": 0.8085511580885565,
+      "dim2": 0.13709284888326503,
+      "dim3": 0.401427907130851,
+      "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Convenience</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Supermarket</b> over anything else."
+    },
+    {
+      "id": "Micheal",
+      "dim1": 0.10977983804627124,
+      "dim2": 0.2730576959782707,
+      "dim3": -3.5893836553810203,
+      "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>LowPrices</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>OfficeDept</b> over anything else."
+    },
+    {
+      "id": "Elisabeth",
+      "dim1": 0.01366969997716054,
+      "dim2": 0.540259929618912,
+      "dim3": -4.112894525558032,
+      "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>LowPrices</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>PaperFactory</b> over anything else."
+    }
+  ],
+  "variance_explained": [
+    0.6102676726403023,
+    0.38258133946378126,
+    0.007150987895916353
+  ],
+  "projections": {
+    "2d": {
+      "brands": [
+        {
+          "name": "OfficeStore",
+          "dim1": -2.036433214117698,
+          "dim2": -1.3018728421545054,
+          "dim3": 0.0,
+          "insight": "<b>Key Strengths:</b> Heavily associated with <b>'ServiceQuality'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'LowPrices'</b>.<br><br><b>Market Positioning:</b> It sits solidly between <b>'ServiceQuality'</b> and <b>'LargeChoice'</b>.<br>This natively signifies that it has successfully blended these two distinct market identities together.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'OfficeDept'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+        },
+        {
+          "name": "PaperFactory",
+          "dim1": -1.2600111450165077,
+          "dim2": 2.1960826864619962,
+          "dim3": 0.0,
+          "insight": "<b>Key Strengths:</b> Heavily associated with <b>'LowPrices'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'Convenience'</b>.<br><br><b>Market Positioning:</b> It strictly orbits the <b>'LowPrices'</b> direction.<br>This isolates that specific attribute as its absolute core identity.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'OfficeStore'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+        },
+        {
+          "name": "OfficeDept",
+          "dim1": 0.6627998716366683,
+          "dim2": -1.253747947067764,
+          "dim3": 0.0,
+          "insight": "<b>Key Strengths:</b> Heavily associated with <b>'Convenience'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'LowPrices'</b>.<br><br><b>Market Positioning:</b> It sits solidly between <b>'Convenience'</b> and <b>'ProductQuality'</b>.<br>This natively signifies that it has successfully blended these two distinct market identities together.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'Supermarket'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+        },
+        {
+          "name": "Supermarket",
+          "dim1": 2.633644487497537,
+          "dim2": 0.3595381027602739,
+          "dim3": 0.0,
+          "insight": "<b>Key Strengths:</b> Heavily associated with <b>'Convenience'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'LargeChoice'</b>.<br><br><b>Market Positioning:</b> It strictly orbits the <b>'Convenience'</b> direction.<br>This isolates that specific attribute as its absolute core identity.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'OfficeDept'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+        }
+      ],
+      "attributes": [
+        {
+          "name": "LargeChoice",
+          "dim1": -1.1945055390192523,
+          "dim2": -0.23555514710550532,
+          "dim3": 0.0,
+          "insight": "<b>What this arrow means:</b><br>This attribute moderately separates competitors. It's important, but doesn't completely define the market landscape on its own."
+        },
+        {
+          "name": "LowPrices",
+          "dim1": 0.41054146771178335,
+          "dim2": 1.0800073882434649,
+          "dim3": 0.0,
+          "insight": "<b>What this arrow means:</b><br>This attribute moderately separates competitors. It's important, but doesn't completely define the market landscape on its own."
+        },
+        {
+          "name": "ServiceQuality",
+          "dim1": -0.742389130426305,
+          "dim2": -0.7363426544607146,
+          "dim3": 0.0,
+          "insight": "<b>What this arrow means:</b><br>This attribute moderately separates competitors. It's important, but doesn't completely define the market landscape on its own."
+        },
+        {
+          "name": "ProductQuality",
+          "dim1": -0.17836313333603243,
+          "dim2": -0.39292396334222185,
+          "dim3": 0.0,
+          "insight": "<b>What this arrow means:</b><br>This trait does not pull brands apart significantly. Most brands perform similarly on this attribute, meaning it's likely a standard industry expectation rather than a unique selling point."
+        },
+        {
+          "name": "Convenience",
+          "dim1": 1.4804331409189808,
+          "dim2": -0.9061508023548739,
+          "dim3": 0.0,
+          "insight": "<b>What this arrow means:</b><br>This is a massive market differentiator. Brands positioned far along this arrow are heavily defined by this trait, while those on the opposite side are severely lacking it."
+        }
+      ],
+      "respondents": [
+        {
+          "id": "John",
+          "dim1": -0.7124410200194459,
+          "dim2": -0.4042950825239062,
+          "dim3": 0.0,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>ServiceQuality</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>OfficeStore</b> over anything else."
+        },
+        {
+          "id": "Mika",
+          "dim1": -0.305663983246339,
+          "dim2": -0.3546938246710647,
+          "dim3": 0.0,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>ServiceQuality</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>OfficeStore</b> over anything else."
+        },
+        {
+          "id": "Lorl",
+          "dim1": -0.26011037194061215,
+          "dim2": -0.46934977490259444,
+          "dim3": 0.0,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>ProductQuality</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>OfficeStore</b> over anything else."
+        },
+        {
+          "id": "Mary",
+          "dim1": -0.20955384517722825,
+          "dim2": -0.621896058311706,
+          "dim3": 0.0,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>ProductQuality</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>OfficeStore</b> over anything else."
+        },
+        {
+          "id": "Rajdeep",
+          "dim1": -0.23777388744394817,
+          "dim2": 0.6490604175128118,
+          "dim3": 0.0,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>LowPrices</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>PaperFactory</b> over anything else."
+        },
+        {
+          "id": "Antoine",
+          "dim1": -0.4067770367731067,
+          "dim2": -0.04960125785284134,
+          "dim3": 0.0,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>LargeChoice</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>OfficeStore</b> over anything else."
+        },
+        {
+          "id": "Yoshi",
+          "dim1": -0.15033053389434095,
+          "dim2": -0.1962920789243235,
+          "dim3": 0.0,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>ServiceQuality</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>OfficeStore</b> over anything else."
+        },
+        {
+          "id": "Hubert",
+          "dim1": 0.8085511580885565,
+          "dim2": 0.13709284888326498,
+          "dim3": 0.0,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Convenience</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Supermarket</b> over anything else."
+        },
+        {
+          "id": "Micheal",
+          "dim1": 0.10977983804627123,
+          "dim2": 0.2730576959782708,
+          "dim3": 0.0,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>LowPrices</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>PaperFactory</b> over anything else."
+        },
+        {
+          "id": "Elisabeth",
+          "dim1": 0.013669699977160511,
+          "dim2": 0.5402599296189121,
+          "dim3": 0.0,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>LowPrices</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>PaperFactory</b> over anything else."
+        }
+      ],
+      "variance_explained": [
+        0.6102676726403023,
+        0.38258133946378126,
+        0.0
+      ],
+      "pca_components": [
+        {
+          "name": "PC1",
+          "terms": [
+            {
+              "attribute": "LargeChoice",
+              "coefficient": -0.5714078502445127
+            },
+            {
+              "attribute": "LowPrices",
+              "coefficient": 0.1963880533312757
+            },
+            {
+              "attribute": "ServiceQuality",
+              "coefficient": -0.35513186268695157
+            },
+            {
+              "attribute": "ProductQuality",
+              "coefficient": -0.0853224127081884
+            },
+            {
+              "attribute": "Convenience",
+              "coefficient": 0.7081851785951513
+            }
+          ]
+        },
+        {
+          "name": "PC2",
+          "terms": [
+            {
+              "attribute": "LargeChoice",
+              "coefficient": -0.1423144254747819
+            },
+            {
+              "attribute": "LowPrices",
+              "coefficient": 0.6525038100634065
+            },
+            {
+              "attribute": "ServiceQuality",
+              "coefficient": -0.4448732414037039
+            },
+            {
+              "attribute": "ProductQuality",
+              "coefficient": -0.2373913233714079
+            },
+            {
+              "attribute": "Convenience",
+              "coefficient": -0.5474655613145486
+            }
+          ]
+        }
+      ]
+    },
+    "3d": {
+      "brands": [
+        {
+          "name": "OfficeStore",
+          "dim1": -2.036433214117698,
+          "dim2": -1.3018728421545054,
+          "dim3": 0.18692743859265618,
+          "insight": "<b>Key Strengths:</b> Heavily associated with <b>'ServiceQuality'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'LowPrices'</b>.<br><br><b>Market Positioning:</b> It sits solidly between <b>'ServiceQuality'</b> and <b>'LargeChoice'</b>.<br>This natively signifies that it has successfully blended these two distinct market identities together.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'OfficeDept'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+        },
+        {
+          "name": "PaperFactory",
+          "dim1": -1.2600111450165077,
+          "dim2": 2.1960826864619962,
+          "dim3": -0.08042231441617309,
+          "insight": "<b>Key Strengths:</b> Heavily associated with <b>'LowPrices'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'Convenience'</b>.<br><br><b>Market Positioning:</b> It strictly orbits the <b>'LowPrices'</b> direction.<br>This isolates that specific attribute as its absolute core identity.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'OfficeStore'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+        },
+        {
+          "name": "OfficeDept",
+          "dim1": 0.6627998716366683,
+          "dim2": -1.253747947067764,
+          "dim3": -0.2840553033861232,
+          "insight": "<b>Key Strengths:</b> Heavily associated with <b>'Convenience'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'LowPrices'</b>.<br><br><b>Market Positioning:</b> It strictly orbits the <b>'Convenience'</b> direction.<br>This isolates that specific attribute as its absolute core identity.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'Supermarket'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+        },
+        {
+          "name": "Supermarket",
+          "dim1": 2.633644487497537,
+          "dim2": 0.3595381027602739,
+          "dim3": 0.17755017920964034,
+          "insight": "<b>Key Strengths:</b> Heavily associated with <b>'Convenience'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'LargeChoice'</b>.<br><br><b>Market Positioning:</b> It strictly orbits the <b>'Convenience'</b> direction.<br>This isolates that specific attribute as its absolute core identity.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'OfficeDept'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+        }
+      ],
+      "attributes": [
+        {
+          "name": "LargeChoice",
+          "dim1": -1.1945055390192523,
+          "dim2": -0.23555514710550532,
+          "dim3": -0.119737030993323,
+          "insight": "<b>What this arrow means:</b><br>This attribute moderately separates competitors. It's important, but doesn't completely define the market landscape on its own."
+        },
+        {
+          "name": "LowPrices",
+          "dim1": 0.41054146771178335,
+          "dim2": 1.0800073882434649,
+          "dim3": 0.029547892681495946,
+          "insight": "<b>What this arrow means:</b><br>This attribute moderately separates competitors. It's important, but doesn't completely define the market landscape on its own."
+        },
+        {
+          "name": "ServiceQuality",
+          "dim1": -0.742389130426305,
+          "dim2": -0.7363426544607146,
+          "dim3": 0.05765883204930525,
+          "insight": "<b>What this arrow means:</b><br>This attribute moderately separates competitors. It's important, but doesn't completely define the market landscape on its own."
+        },
+        {
+          "name": "ProductQuality",
+          "dim1": -0.17836313333603243,
+          "dim2": -0.39292396334222185,
+          "dim3": 0.17213565880237153,
+          "insight": "<b>What this arrow means:</b><br>This trait does not pull brands apart significantly. Most brands perform similarly on this attribute, meaning it's likely a standard industry expectation rather than a unique selling point."
+        },
+        {
+          "name": "Convenience",
+          "dim1": 1.4804331409189808,
+          "dim2": -0.9061508023548739,
+          "dim3": -0.05515226190929406,
+          "insight": "<b>What this arrow means:</b><br>This is a massive market differentiator. Brands positioned far along this arrow are heavily defined by this trait, while those on the opposite side are severely lacking it."
+        }
+      ],
+      "respondents": [
+        {
+          "id": "John",
+          "dim1": -0.7124410200194459,
+          "dim2": -0.40429508252390634,
+          "dim3": 0.12208296304615929,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>ServiceQuality</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>OfficeStore</b> over anything else."
+        },
+        {
+          "id": "Mika",
+          "dim1": -0.305663983246339,
+          "dim2": -0.35469382467106475,
+          "dim3": -1.788022924712897,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>LargeChoice</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>OfficeDept</b> over anything else."
+        },
+        {
+          "id": "Lorl",
+          "dim1": -0.2601103719406122,
+          "dim2": -0.4693497749025943,
+          "dim3": 0.5845523517000901,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>ProductQuality</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>OfficeStore</b> over anything else."
+        },
+        {
+          "id": "Mary",
+          "dim1": -0.20955384517722828,
+          "dim2": -0.6218960583117065,
+          "dim3": -1.2645120545358863,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>ServiceQuality</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>OfficeStore</b> over anything else."
+        },
+        {
+          "id": "Rajdeep",
+          "dim1": -0.23777388744394815,
+          "dim2": 0.6490604175128118,
+          "dim3": -3.4195970167670082,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>LargeChoice</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>PaperFactory</b> over anything else."
+        },
+        {
+          "id": "Antoine",
+          "dim1": -0.4067770367731067,
+          "dim2": -0.04960125785284128,
+          "dim3": 1.910105887759056,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>ProductQuality</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>OfficeStore</b> over anything else."
+        },
+        {
+          "id": "Yoshi",
+          "dim1": -0.15033053389434095,
+          "dim2": -0.19629207892432352,
+          "dim3": -3.004831303680931,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>LargeChoice</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>OfficeDept</b> over anything else."
+        },
+        {
+          "id": "Hubert",
+          "dim1": 0.8085511580885565,
+          "dim2": 0.13709284888326503,
+          "dim3": 0.401427907130851,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Convenience</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Supermarket</b> over anything else."
+        },
+        {
+          "id": "Micheal",
+          "dim1": 0.10977983804627124,
+          "dim2": 0.2730576959782707,
+          "dim3": -3.5893836553810203,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>LowPrices</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>OfficeDept</b> over anything else."
+        },
+        {
+          "id": "Elisabeth",
+          "dim1": 0.01366969997716054,
+          "dim2": 0.540259929618912,
+          "dim3": -4.112894525558032,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>LowPrices</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>PaperFactory</b> over anything else."
+        }
+      ],
+      "variance_explained": [
+        0.6102676726403023,
+        0.38258133946378126,
+        0.007150987895916353
+      ],
+      "pca_components": [
+        {
+          "name": "PC1",
+          "terms": [
+            {
+              "attribute": "LargeChoice",
+              "coefficient": -0.5714078502445127
+            },
+            {
+              "attribute": "LowPrices",
+              "coefficient": 0.1963880533312757
+            },
+            {
+              "attribute": "ServiceQuality",
+              "coefficient": -0.35513186268695157
+            },
+            {
+              "attribute": "ProductQuality",
+              "coefficient": -0.0853224127081884
+            },
+            {
+              "attribute": "Convenience",
+              "coefficient": 0.7081851785951513
+            }
+          ]
+        },
+        {
+          "name": "PC2",
+          "terms": [
+            {
+              "attribute": "LargeChoice",
+              "coefficient": -0.1423144254747819
+            },
+            {
+              "attribute": "LowPrices",
+              "coefficient": 0.6525038100634065
+            },
+            {
+              "attribute": "ServiceQuality",
+              "coefficient": -0.4448732414037039
+            },
+            {
+              "attribute": "ProductQuality",
+              "coefficient": -0.2373913233714079
+            },
+            {
+              "attribute": "Convenience",
+              "coefficient": -0.5474655613145486
+            }
+          ]
+        },
+        {
+          "name": "PC3",
+          "terms": [
+            {
+              "attribute": "LargeChoice",
+              "coefficient": -0.5291315783419875
+            },
+            {
+              "attribute": "LowPrices",
+              "coefficient": 0.1305755033470929
+            },
+            {
+              "attribute": "ServiceQuality",
+              "coefficient": 0.2548009463280058
+            },
+            {
+              "attribute": "ProductQuality",
+              "coefficient": 0.7606870829803338
+            },
+            {
+              "attribute": "Convenience",
+              "coefficient": -0.2437241273739516
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "raw_perceptual": [
+    {
+      "brand": "OfficeStore",
+      "scores": [
+        5.2,
+        2.1,
+        4.2,
+        3.7,
+        2.7
+      ]
+    },
+    {
+      "brand": "PaperFactory",
+      "scores": [
+        4.4,
+        4.5,
+        2.3,
+        2.6,
+        1.4
+      ]
+    },
+    {
+      "brand": "OfficeDept",
+      "scores": [
+        3.9,
+        2.6,
+        3.1,
+        3.1,
+        4.7
+      ]
+    },
+    {
+      "brand": "Supermarket",
+      "scores": [
+        2.3,
+        4.1,
+        1.8,
+        2.9,
+        5.1
+      ]
+    }
+  ],
+  "attribute_names": [
+    "LargeChoice",
+    "LowPrices",
+    "ServiceQuality",
+    "ProductQuality",
+    "Convenience"
+  ],
+  "conjoint_insights": {
+    "part_worth_utilities": {
+      "Baseline_Intercept": 3.4000000000000004,
+      "LargeChoice_Medium": -0.20000000000000018,
+      "Convenience_Medium": -0.9000000000000005
+    },
+    "relative_importance": {
+      "LargeChoice": 18.181818181818187,
+      "LowPrices": 0.0,
+      "ServiceQuality": 0.0,
+      "ProductQuality": 0.0,
+      "Convenience": 81.81818181818183
+    },
+    "model_r2_accuracy": 0.1086848635235732,
+    "has_signal": true,
+    "message": ""
+  }
+}
