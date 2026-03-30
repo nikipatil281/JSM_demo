@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { ChevronsDown } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ChevronsDown } from 'lucide-react';
 import { MapViewer } from './MapViewer';
 
 const HERO_PARALLAX_LAYERS = [
@@ -86,7 +86,13 @@ function RevealSection({ className = '', children }) {
   );
 }
 
-export function ExampleWalkthrough({ onUseCustomFramework, onUseSameAttributes }) {
+export function ExampleWalkthrough({
+  example,
+  onUseCustomFramework,
+  onUseSameAttributes,
+  onNextExample,
+  onPreviousExample,
+}) {
   const [perceptualRows, setPerceptualRows] = useState([]);
   const [preferenceRows, setPreferenceRows] = useState([]);
   const [exampleData, setExampleData] = useState(null);
@@ -98,10 +104,15 @@ export function ExampleWalkthrough({ onUseCustomFramework, onUseSameAttributes }
 
     async function loadExample() {
       try {
+        setExampleError(null);
+        setExampleData(null);
+        setPerceptualRows([]);
+        setPreferenceRows([]);
+
         const [perceptualResponse, preferenceResponse, mapResponse] = await Promise.all([
-          fetch('/examples/officestore-perceptual.csv'),
-          fetch('/examples/officestore-preference.csv'),
-          fetch('/examples/officestore-map.json'),
+          fetch(`/examples/${example.filePrefix}-perceptual.csv`),
+          fetch(`/examples/${example.filePrefix}-preference.csv`),
+          fetch(`/examples/${example.filePrefix}-map.json`),
         ]);
 
         if (!perceptualResponse.ok || !preferenceResponse.ok || !mapResponse.ok) {
@@ -131,7 +142,7 @@ export function ExampleWalkthrough({ onUseCustomFramework, onUseSameAttributes }
     return () => {
       isMounted = false;
     };
-  }, []);
+  }, [example]);
 
   useEffect(() => {
     const stage = heroStageRef.current;
@@ -186,6 +197,24 @@ export function ExampleWalkthrough({ onUseCustomFramework, onUseSameAttributes }
     };
   }, []);
 
+  const switchExampleAction = onNextExample
+    ? {
+        label: example.switchActionLabel,
+        text: example.switchActionText,
+        onClick: onNextExample,
+        icon: <ArrowRight size={16} />,
+        reverse: false,
+      }
+    : onPreviousExample
+      ? {
+          label: example.switchActionLabel,
+          text: example.switchActionText,
+          onClick: onPreviousExample,
+          icon: <ArrowLeft size={16} />,
+          reverse: true,
+        }
+      : null;
+
   return (
     <section className="example-page">
       <div ref={heroStageRef} className="example-page-backdrop" aria-hidden="true">
@@ -204,13 +233,17 @@ export function ExampleWalkthrough({ onUseCustomFramework, onUseSameAttributes }
         <div className="example-hero-shell">
           <div className="example-parallax-content example-hero-grid">
             <div className="landing-copy example-copy">
-              <span className="eyebrow">Worked Example</span>
-              <h2>See one complete Joint Space Map workflow first</h2>
-              <p>
-                This page uses the ready-made OfficeStore sample dataset. We start with the two
-                CSV inputs, show what each one means, and then preview the perceptual map and
-                Joint Space Map generated from that same data.
-              </p>
+              <div className="example-dataset-chip">
+                <span className="eyebrow">{example.heroEyebrow}</span>
+                <div className="example-dataset-chip__details">
+                  <strong>{example.datasetName}</strong>
+                  <span>
+                    Example {example.pageNumber} of {example.totalPages} · {example.datasetContext}
+                  </span>
+                </div>
+              </div>
+              <h2>{example.heroTitle}</h2>
+              <p>{example.heroDescription}</p>
             </div>
 
             <div className="example-steps">
@@ -219,8 +252,9 @@ export function ExampleWalkthrough({ onUseCustomFramework, onUseSameAttributes }
                 <div>
                   <h3>Perceptual data</h3>
                   <p>
-                    This table describes how each brand scores on market attributes such as
-                    choice, pricing, service, quality, and convenience.
+                    This table describes how each brand scores on the attributes included in the
+                    study. Those values define how the brands are positioned relative to one
+                    another.
                   </p>
                 </div>
               </div>
@@ -338,6 +372,27 @@ export function ExampleWalkthrough({ onUseCustomFramework, onUseSameAttributes }
         <RevealSection className="example-loading-section">
           <div className="glass-panel" style={{ textAlign: 'center' }}>
             <p>Loading the example dataset and maps...</p>
+          </div>
+        </RevealSection>
+      )}
+
+      {switchExampleAction && (
+        <RevealSection className="example-switch-section">
+          <div className="glass-panel example-switch-panel">
+            <div className="example-switch-copy">
+              <span className="choice-kicker">Browse Examples</span>
+              <h3>{switchExampleAction.label}</h3>
+              <p>{switchExampleAction.text}</p>
+            </div>
+            <button
+              type="button"
+              className={`btn-primary example-switch-button ${switchExampleAction.reverse ? 'is-reverse' : ''}`}
+              onClick={switchExampleAction.onClick}
+            >
+              {switchExampleAction.reverse && switchExampleAction.icon}
+              <span>{switchExampleAction.label}</span>
+              {!switchExampleAction.reverse && switchExampleAction.icon}
+            </button>
           </div>
         </RevealSection>
       )}

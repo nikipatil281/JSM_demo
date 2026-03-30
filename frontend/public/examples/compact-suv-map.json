@@ -1,0 +1,804 @@
+{
+  "brands": [
+    {
+      "name": "Kia",
+      "dim1": -6.987552963734073,
+      "dim2": -4.24628933756505,
+      "dim3": -0.46582290282730415,
+      "insight": "<b>Key Strengths:</b> Heavily associated with <b>'Bootspace'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'Mileage'</b>.<br><br><b>Market Positioning:</b> It strictly orbits the <b>'Bootspace'</b> direction.<br>This isolates that specific attribute as its absolute core identity.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'Toyota'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+    },
+    {
+      "name": "Hyundai",
+      "dim1": 3.2502013948805493,
+      "dim2": -4.478439172873511,
+      "dim3": 5.463895255780579,
+      "insight": "<b>Key Strengths:</b> Heavily associated with <b>'Transmission Type'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'Fuel Type'</b>.<br><br><b>Market Positioning:</b> It sits solidly between <b>'Transmission Type'</b> and <b>'Mileage'</b>.<br>This natively signifies that it has successfully blended these two distinct market identities together.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'Honda'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+    },
+    {
+      "name": "Toyota",
+      "dim1": -4.004541009820107,
+      "dim2": -0.471130773784945,
+      "dim3": -3.304366806410099,
+      "insight": "<b>Key Strengths:</b> Heavily associated with <b>'Fuel Type'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'Mileage'</b>.<br><br><b>Market Positioning:</b> It sits near the central origin of the map.<br>Meaning it is fundamentally a 'middle-of-the-road' product without a highly extreme polarizing identity.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'Kia'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+    },
+    {
+      "name": "Honda",
+      "dim1": 6.760320168377462,
+      "dim2": -1.2224834252801995,
+      "dim3": -2.8938745088028153,
+      "insight": "<b>Key Strengths:</b> Heavily associated with <b>'Transmission Type'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'Bootspace'</b>.<br><br><b>Market Positioning:</b> It sits solidly between <b>'Transmission Type'</b> and <b>'Mileage'</b>.<br>This natively signifies that it has successfully blended these two distinct market identities together.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'Tata'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+    },
+    {
+      "name": "Tata",
+      "dim1": 3.571277952092895,
+      "dim2": 2.961023077084559,
+      "dim3": -1.8786922846024694,
+      "insight": "<b>Key Strengths:</b> Heavily associated with <b>'Price'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'Bootspace'</b>.<br><br><b>Market Positioning:</b> It sits solidly between <b>'Price'</b> and <b>'Fuel Type'</b>.<br>This natively signifies that it has successfully blended these two distinct market identities together.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'Honda'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+    },
+    {
+      "name": "Mahindra",
+      "dim1": -2.58970554179673,
+      "dim2": 7.457319632419148,
+      "dim3": 3.078861246862111,
+      "insight": "<b>Key Strengths:</b> Heavily associated with <b>'Price'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'Safety'</b>.<br><br><b>Market Positioning:</b> It sits solidly between <b>'Price'</b> and <b>'Comfort Features'</b>.<br>This natively signifies that it has successfully blended these two distinct market identities together.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'Tata'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Fuel Type",
+      "dim1": 0.10597287286620354,
+      "dim2": 0.6133766156988255,
+      "dim3": -1.236895561455078,
+      "insight": "<b>What this arrow means:</b><br>This trait does not pull brands apart significantly. Most brands perform similarly on this attribute, meaning it's likely a standard industry expectation rather than a unique selling point."
+    },
+    {
+      "name": "Transmission Type",
+      "dim1": 3.6691361543178935,
+      "dim2": -1.4800989436360685,
+      "dim3": 0.14858352214135884,
+      "insight": "<b>What this arrow means:</b><br>This is a massive market differentiator. Brands positioned far along this arrow are heavily defined by this trait, while those on the opposite side are severely lacking it."
+    },
+    {
+      "name": "Price",
+      "dim1": 0.632910943277708,
+      "dim2": 3.5596871956730625,
+      "dim3": -0.025516539669351374,
+      "insight": "<b>What this arrow means:</b><br>This is a massive market differentiator. Brands positioned far along this arrow are heavily defined by this trait, while those on the opposite side are severely lacking it."
+    },
+    {
+      "name": "Mileage",
+      "dim1": 3.0825965564613376,
+      "dim2": -0.3015599632016947,
+      "dim3": 0.4876340236692677,
+      "insight": "<b>What this arrow means:</b><br>This attribute moderately separates competitors. It's important, but doesn't completely define the market landscape on its own."
+    },
+    {
+      "name": "Bootspace",
+      "dim1": -1.6623838110121285,
+      "dim2": -0.9309908371688609,
+      "dim3": 2.6847837112363337,
+      "insight": "<b>What this arrow means:</b><br>This is a massive market differentiator. Brands positioned far along this arrow are heavily defined by this trait, while those on the opposite side are severely lacking it."
+    },
+    {
+      "name": "Safety",
+      "dim1": 0.21127705349496403,
+      "dim2": -0.9416790463596595,
+      "dim3": -0.1176964935463019,
+      "insight": "<b>What this arrow means:</b><br>This trait does not pull brands apart significantly. Most brands perform similarly on this attribute, meaning it's likely a standard industry expectation rather than a unique selling point."
+    },
+    {
+      "name": "Comfort Features",
+      "dim1": 1.3902484357105027,
+      "dim2": 1.9374933259748537,
+      "dim3": 1.8607339649640215,
+      "insight": "<b>What this arrow means:</b><br>This attribute moderately separates competitors. It's important, but doesn't completely define the market landscape on its own."
+    }
+  ],
+  "respondents": [
+    {
+      "id": "Aarav",
+      "dim1": -0.09863100174812577,
+      "dim2": 0.16933650155347543,
+      "dim3": -0.505830990483452,
+      "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Fuel Type</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Toyota</b> over anything else."
+    },
+    {
+      "id": "Diya",
+      "dim1": 0.4153097918049837,
+      "dim2": 0.2779751901240874,
+      "dim3": 0.35751304664381856,
+      "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Comfort Features</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Mahindra</b> over anything else."
+    },
+    {
+      "id": "Rohan",
+      "dim1": 0.10145851724547203,
+      "dim2": -0.01519772024371332,
+      "dim3": -0.14511170143830612,
+      "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Fuel Type</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Honda</b> over anything else."
+    },
+    {
+      "id": "Meera",
+      "dim1": -0.018835134763578544,
+      "dim2": 0.3175153743321066,
+      "dim3": -0.40228409633437257,
+      "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Fuel Type</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Tata</b> over anything else."
+    },
+    {
+      "id": "Kabir",
+      "dim1": 0.10121421216134371,
+      "dim2": -0.16899542933489103,
+      "dim3": -0.05213018515487608,
+      "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Safety</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Honda</b> over anything else."
+    },
+    {
+      "id": "Anaya",
+      "dim1": -0.5628360574393078,
+      "dim2": 0.03372240723108703,
+      "dim3": -0.16972837242140806,
+      "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Bootspace</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Kia</b> over anything else."
+    },
+    {
+      "id": "Ishaan",
+      "dim1": -0.16234241333619234,
+      "dim2": -0.34576505962188336,
+      "dim3": -0.40801673109116243,
+      "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Safety</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Kia</b> over anything else."
+    },
+    {
+      "id": "Saanvi",
+      "dim1": 0.08017694619972557,
+      "dim2": -0.0300241657711621,
+      "dim3": -0.636785569886128,
+      "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Fuel Type</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Honda</b> over anything else."
+    },
+    {
+      "id": "Vivaan",
+      "dim1": 0.12809092330874694,
+      "dim2": 0.061460591724705645,
+      "dim3": 0.447249451608911,
+      "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Comfort Features</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Hyundai</b> over anything else."
+    },
+    {
+      "id": "Myra",
+      "dim1": -0.39059929739916627,
+      "dim2": 0.2450611859642909,
+      "dim3": 0.12275475726197019,
+      "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Bootspace</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Mahindra</b> over anything else."
+    }
+  ],
+  "variance_explained": [
+    0.43235853616881154,
+    0.3203990597364325,
+    0.19181967181321685
+  ],
+  "projections": {
+    "2d": {
+      "brands": [
+        {
+          "name": "Kia",
+          "dim1": -6.987552963734073,
+          "dim2": -4.24628933756505,
+          "dim3": 0.0,
+          "insight": "<b>Key Strengths:</b> Heavily associated with <b>'Bootspace'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'Comfort Features'</b>.<br><br><b>Market Positioning:</b> It strictly orbits the <b>'Bootspace'</b> direction.<br>This isolates that specific attribute as its absolute core identity.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'Toyota'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+        },
+        {
+          "name": "Hyundai",
+          "dim1": 3.2502013948805493,
+          "dim2": -4.478439172873511,
+          "dim3": 0.0,
+          "insight": "<b>Key Strengths:</b> Heavily associated with <b>'Safety'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'Fuel Type'</b>.<br><br><b>Market Positioning:</b> It sits solidly between <b>'Safety'</b> and <b>'Transmission Type'</b>.<br>This natively signifies that it has successfully blended these two distinct market identities together.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'Honda'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+        },
+        {
+          "name": "Toyota",
+          "dim1": -4.004541009820107,
+          "dim2": -0.471130773784945,
+          "dim3": 0.0,
+          "insight": "<b>Key Strengths:</b> Heavily associated with <b>'Bootspace'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'Mileage'</b>.<br><br><b>Market Positioning:</b> It strictly orbits the <b>'Bootspace'</b> direction.<br>This isolates that specific attribute as its absolute core identity.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'Kia'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+        },
+        {
+          "name": "Honda",
+          "dim1": 6.760320168377462,
+          "dim2": -1.2224834252801995,
+          "dim3": 0.0,
+          "insight": "<b>Key Strengths:</b> Heavily associated with <b>'Mileage'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'Bootspace'</b>.<br><br><b>Market Positioning:</b> It sits solidly between <b>'Mileage'</b> and <b>'Transmission Type'</b>.<br>This natively signifies that it has successfully blended these two distinct market identities together.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'Hyundai'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+        },
+        {
+          "name": "Tata",
+          "dim1": 3.571277952092895,
+          "dim2": 2.961023077084559,
+          "dim3": 0.0,
+          "insight": "<b>Key Strengths:</b> Heavily associated with <b>'Comfort Features'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'Bootspace'</b>.<br><br><b>Market Positioning:</b> It sits solidly between <b>'Comfort Features'</b> and <b>'Price'</b>.<br>This natively signifies that it has successfully blended these two distinct market identities together.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'Honda'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+        },
+        {
+          "name": "Mahindra",
+          "dim1": -2.58970554179673,
+          "dim2": 7.457319632419148,
+          "dim3": 0.0,
+          "insight": "<b>Key Strengths:</b> Heavily associated with <b>'Fuel Type'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'Safety'</b>.<br><br><b>Market Positioning:</b> It sits solidly between <b>'Fuel Type'</b> and <b>'Price'</b>.<br>This natively signifies that it has successfully blended these two distinct market identities together.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'Tata'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Fuel Type",
+          "dim1": 0.10597287286620354,
+          "dim2": 0.6133766156988255,
+          "dim3": 0.0,
+          "insight": "<b>What this arrow means:</b><br>This trait does not pull brands apart significantly. Most brands perform similarly on this attribute, meaning it's likely a standard industry expectation rather than a unique selling point."
+        },
+        {
+          "name": "Transmission Type",
+          "dim1": 3.6691361543178935,
+          "dim2": -1.4800989436360685,
+          "dim3": 0.0,
+          "insight": "<b>What this arrow means:</b><br>This is a massive market differentiator. Brands positioned far along this arrow are heavily defined by this trait, while those on the opposite side are severely lacking it."
+        },
+        {
+          "name": "Price",
+          "dim1": 0.632910943277708,
+          "dim2": 3.5596871956730625,
+          "dim3": 0.0,
+          "insight": "<b>What this arrow means:</b><br>This is a massive market differentiator. Brands positioned far along this arrow are heavily defined by this trait, while those on the opposite side are severely lacking it."
+        },
+        {
+          "name": "Mileage",
+          "dim1": 3.0825965564613376,
+          "dim2": -0.3015599632016947,
+          "dim3": 0.0,
+          "insight": "<b>What this arrow means:</b><br>This attribute moderately separates competitors. It's important, but doesn't completely define the market landscape on its own."
+        },
+        {
+          "name": "Bootspace",
+          "dim1": -1.6623838110121285,
+          "dim2": -0.9309908371688609,
+          "dim3": 0.0,
+          "insight": "<b>What this arrow means:</b><br>This attribute moderately separates competitors. It's important, but doesn't completely define the market landscape on its own."
+        },
+        {
+          "name": "Safety",
+          "dim1": 0.21127705349496403,
+          "dim2": -0.9416790463596595,
+          "dim3": 0.0,
+          "insight": "<b>What this arrow means:</b><br>This trait does not pull brands apart significantly. Most brands perform similarly on this attribute, meaning it's likely a standard industry expectation rather than a unique selling point."
+        },
+        {
+          "name": "Comfort Features",
+          "dim1": 1.3902484357105027,
+          "dim2": 1.9374933259748537,
+          "dim3": 0.0,
+          "insight": "<b>What this arrow means:</b><br>This attribute moderately separates competitors. It's important, but doesn't completely define the market landscape on its own."
+        }
+      ],
+      "respondents": [
+        {
+          "id": "Aarav",
+          "dim1": -0.09863100174812577,
+          "dim2": 0.16933650155347543,
+          "dim3": 0.0,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Fuel Type</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Mahindra</b> over anything else."
+        },
+        {
+          "id": "Diya",
+          "dim1": 0.4153097918049837,
+          "dim2": 0.27797519012408745,
+          "dim3": 0.0,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Comfort Features</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Honda</b> over anything else."
+        },
+        {
+          "id": "Rohan",
+          "dim1": 0.10145851724547203,
+          "dim2": -0.015197720243713343,
+          "dim3": 0.0,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Mileage</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Honda</b> over anything else."
+        },
+        {
+          "id": "Meera",
+          "dim1": -0.01883513476357855,
+          "dim2": 0.3175153743321066,
+          "dim3": 0.0,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Fuel Type</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Mahindra</b> over anything else."
+        },
+        {
+          "id": "Kabir",
+          "dim1": 0.10121421216134371,
+          "dim2": -0.1689954293348911,
+          "dim3": 0.0,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Safety</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Hyundai</b> over anything else."
+        },
+        {
+          "id": "Anaya",
+          "dim1": -0.5628360574393078,
+          "dim2": 0.033722407231087013,
+          "dim3": 0.0,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Bootspace</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Kia</b> over anything else."
+        },
+        {
+          "id": "Ishaan",
+          "dim1": -0.16234241333619234,
+          "dim2": -0.3457650596218834,
+          "dim3": 0.0,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Bootspace</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Kia</b> over anything else."
+        },
+        {
+          "id": "Saanvi",
+          "dim1": 0.08017694619972557,
+          "dim2": -0.030024165771162188,
+          "dim3": 0.0,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Transmission Type</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Honda</b> over anything else."
+        },
+        {
+          "id": "Vivaan",
+          "dim1": 0.12809092330874694,
+          "dim2": 0.061460591724705686,
+          "dim3": 0.0,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Comfort Features</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Honda</b> over anything else."
+        },
+        {
+          "id": "Myra",
+          "dim1": -0.39059929739916627,
+          "dim2": 0.24506118596429094,
+          "dim3": 0.0,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Bootspace</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Mahindra</b> over anything else."
+        }
+      ],
+      "variance_explained": [
+        0.43235853616881154,
+        0.3203990597364325,
+        0.0
+      ],
+      "pca_components": [
+        {
+          "name": "PC1",
+          "terms": [
+            {
+              "attribute": "Fuel Type",
+              "coefficient": 0.019985024350095526
+            },
+            {
+              "attribute": "Transmission Type",
+              "coefficient": 0.691948546874248
+            },
+            {
+              "attribute": "Price",
+              "coefficient": 0.11935828736866122
+            },
+            {
+              "attribute": "Mileage",
+              "coefficient": 0.5813352566196922
+            },
+            {
+              "attribute": "Bootspace",
+              "coefficient": -0.31350269218640076
+            },
+            {
+              "attribute": "Safety",
+              "coefficient": 0.039843942553527543
+            },
+            {
+              "attribute": "Comfort Features",
+              "coefficient": 0.2621817082890222
+            }
+          ]
+        },
+        {
+          "name": "PC2",
+          "terms": [
+            {
+              "attribute": "Fuel Type",
+              "coefficient": 0.1343734882065214
+            },
+            {
+              "attribute": "Transmission Type",
+              "coefficient": -0.32424786478136824
+            },
+            {
+              "attribute": "Price",
+              "coefficient": 0.7798269010658592
+            },
+            {
+              "attribute": "Mileage",
+              "coefficient": -0.06606326867005723
+            },
+            {
+              "attribute": "Bootspace",
+              "coefficient": -0.20395379131980979
+            },
+            {
+              "attribute": "Safety",
+              "coefficient": -0.2062952760045696
+            },
+            {
+              "attribute": "Comfort Features",
+              "coefficient": 0.4244500522594579
+            }
+          ]
+        }
+      ]
+    },
+    "3d": {
+      "brands": [
+        {
+          "name": "Kia",
+          "dim1": -6.987552963734073,
+          "dim2": -4.24628933756505,
+          "dim3": -0.46582290282730415,
+          "insight": "<b>Key Strengths:</b> Heavily associated with <b>'Bootspace'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'Mileage'</b>.<br><br><b>Market Positioning:</b> It strictly orbits the <b>'Bootspace'</b> direction.<br>This isolates that specific attribute as its absolute core identity.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'Toyota'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+        },
+        {
+          "name": "Hyundai",
+          "dim1": 3.2502013948805493,
+          "dim2": -4.478439172873511,
+          "dim3": 5.463895255780579,
+          "insight": "<b>Key Strengths:</b> Heavily associated with <b>'Transmission Type'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'Fuel Type'</b>.<br><br><b>Market Positioning:</b> It sits solidly between <b>'Transmission Type'</b> and <b>'Mileage'</b>.<br>This natively signifies that it has successfully blended these two distinct market identities together.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'Honda'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+        },
+        {
+          "name": "Toyota",
+          "dim1": -4.004541009820107,
+          "dim2": -0.471130773784945,
+          "dim3": -3.304366806410099,
+          "insight": "<b>Key Strengths:</b> Heavily associated with <b>'Fuel Type'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'Mileage'</b>.<br><br><b>Market Positioning:</b> It sits near the central origin of the map.<br>Meaning it is fundamentally a 'middle-of-the-road' product without a highly extreme polarizing identity.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'Kia'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+        },
+        {
+          "name": "Honda",
+          "dim1": 6.760320168377462,
+          "dim2": -1.2224834252801995,
+          "dim3": -2.8938745088028153,
+          "insight": "<b>Key Strengths:</b> Heavily associated with <b>'Transmission Type'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'Bootspace'</b>.<br><br><b>Market Positioning:</b> It sits solidly between <b>'Transmission Type'</b> and <b>'Mileage'</b>.<br>This natively signifies that it has successfully blended these two distinct market identities together.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'Tata'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+        },
+        {
+          "name": "Tata",
+          "dim1": 3.571277952092895,
+          "dim2": 2.961023077084559,
+          "dim3": -1.8786922846024694,
+          "insight": "<b>Key Strengths:</b> Heavily associated with <b>'Price'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'Bootspace'</b>.<br><br><b>Market Positioning:</b> It sits solidly between <b>'Price'</b> and <b>'Fuel Type'</b>.<br>This natively signifies that it has successfully blended these two distinct market identities together.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'Honda'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+        },
+        {
+          "name": "Mahindra",
+          "dim1": -2.58970554179673,
+          "dim2": 7.457319632419148,
+          "dim3": 3.078861246862111,
+          "insight": "<b>Key Strengths:</b> Heavily associated with <b>'Price'</b>.<br><b>Weaknesses:</b> Significantly lacks <b>'Safety'</b>.<br><br><b>Market Positioning:</b> It sits solidly between <b>'Price'</b> and <b>'Comfort Features'</b>.<br>This natively signifies that it has successfully blended these two distinct market identities together.<br><br><b>Competitive Landscape:</b> Its closest market rival is <b>'Tata'</b>.<br>It shares this immediate spatial territory and is fighting directly against them for the exact same target audience."
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Fuel Type",
+          "dim1": 0.10597287286620354,
+          "dim2": 0.6133766156988255,
+          "dim3": -1.236895561455078,
+          "insight": "<b>What this arrow means:</b><br>This trait does not pull brands apart significantly. Most brands perform similarly on this attribute, meaning it's likely a standard industry expectation rather than a unique selling point."
+        },
+        {
+          "name": "Transmission Type",
+          "dim1": 3.6691361543178935,
+          "dim2": -1.4800989436360685,
+          "dim3": 0.14858352214135884,
+          "insight": "<b>What this arrow means:</b><br>This is a massive market differentiator. Brands positioned far along this arrow are heavily defined by this trait, while those on the opposite side are severely lacking it."
+        },
+        {
+          "name": "Price",
+          "dim1": 0.632910943277708,
+          "dim2": 3.5596871956730625,
+          "dim3": -0.025516539669351374,
+          "insight": "<b>What this arrow means:</b><br>This is a massive market differentiator. Brands positioned far along this arrow are heavily defined by this trait, while those on the opposite side are severely lacking it."
+        },
+        {
+          "name": "Mileage",
+          "dim1": 3.0825965564613376,
+          "dim2": -0.3015599632016947,
+          "dim3": 0.4876340236692677,
+          "insight": "<b>What this arrow means:</b><br>This attribute moderately separates competitors. It's important, but doesn't completely define the market landscape on its own."
+        },
+        {
+          "name": "Bootspace",
+          "dim1": -1.6623838110121285,
+          "dim2": -0.9309908371688609,
+          "dim3": 2.6847837112363337,
+          "insight": "<b>What this arrow means:</b><br>This is a massive market differentiator. Brands positioned far along this arrow are heavily defined by this trait, while those on the opposite side are severely lacking it."
+        },
+        {
+          "name": "Safety",
+          "dim1": 0.21127705349496403,
+          "dim2": -0.9416790463596595,
+          "dim3": -0.1176964935463019,
+          "insight": "<b>What this arrow means:</b><br>This trait does not pull brands apart significantly. Most brands perform similarly on this attribute, meaning it's likely a standard industry expectation rather than a unique selling point."
+        },
+        {
+          "name": "Comfort Features",
+          "dim1": 1.3902484357105027,
+          "dim2": 1.9374933259748537,
+          "dim3": 1.8607339649640215,
+          "insight": "<b>What this arrow means:</b><br>This attribute moderately separates competitors. It's important, but doesn't completely define the market landscape on its own."
+        }
+      ],
+      "respondents": [
+        {
+          "id": "Aarav",
+          "dim1": -0.09863100174812577,
+          "dim2": 0.16933650155347543,
+          "dim3": -0.505830990483452,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Fuel Type</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Toyota</b> over anything else."
+        },
+        {
+          "id": "Diya",
+          "dim1": 0.4153097918049837,
+          "dim2": 0.2779751901240874,
+          "dim3": 0.35751304664381856,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Comfort Features</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Mahindra</b> over anything else."
+        },
+        {
+          "id": "Rohan",
+          "dim1": 0.10145851724547203,
+          "dim2": -0.01519772024371332,
+          "dim3": -0.14511170143830612,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Fuel Type</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Honda</b> over anything else."
+        },
+        {
+          "id": "Meera",
+          "dim1": -0.018835134763578544,
+          "dim2": 0.3175153743321066,
+          "dim3": -0.40228409633437257,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Fuel Type</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Tata</b> over anything else."
+        },
+        {
+          "id": "Kabir",
+          "dim1": 0.10121421216134371,
+          "dim2": -0.16899542933489103,
+          "dim3": -0.05213018515487608,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Safety</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Honda</b> over anything else."
+        },
+        {
+          "id": "Anaya",
+          "dim1": -0.5628360574393078,
+          "dim2": 0.03372240723108703,
+          "dim3": -0.16972837242140806,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Bootspace</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Kia</b> over anything else."
+        },
+        {
+          "id": "Ishaan",
+          "dim1": -0.16234241333619234,
+          "dim2": -0.34576505962188336,
+          "dim3": -0.40801673109116243,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Safety</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Kia</b> over anything else."
+        },
+        {
+          "id": "Saanvi",
+          "dim1": 0.08017694619972557,
+          "dim2": -0.0300241657711621,
+          "dim3": -0.636785569886128,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Fuel Type</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Honda</b> over anything else."
+        },
+        {
+          "id": "Vivaan",
+          "dim1": 0.12809092330874694,
+          "dim2": 0.061460591724705645,
+          "dim3": 0.447249451608911,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Comfort Features</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Hyundai</b> over anything else."
+        },
+        {
+          "id": "Myra",
+          "dim1": -0.39059929739916627,
+          "dim2": 0.2450611859642909,
+          "dim3": 0.12275475726197019,
+          "insight": "<b>What this purchasing vector means:</b><br>Looking at this specific line indicates the consumer's primary purchasing driver originates from heavily weighting <b>Bootspace</b>.<br><br>Based on where all the brands are currently positioned on the map algorithmically,<br>they are overwhelmingly leaning to purchase <b>Mahindra</b> over anything else."
+        }
+      ],
+      "variance_explained": [
+        0.43235853616881154,
+        0.3203990597364325,
+        0.19181967181321685
+      ],
+      "pca_components": [
+        {
+          "name": "PC1",
+          "terms": [
+            {
+              "attribute": "Fuel Type",
+              "coefficient": 0.019985024350095526
+            },
+            {
+              "attribute": "Transmission Type",
+              "coefficient": 0.691948546874248
+            },
+            {
+              "attribute": "Price",
+              "coefficient": 0.11935828736866122
+            },
+            {
+              "attribute": "Mileage",
+              "coefficient": 0.5813352566196922
+            },
+            {
+              "attribute": "Bootspace",
+              "coefficient": -0.31350269218640076
+            },
+            {
+              "attribute": "Safety",
+              "coefficient": 0.039843942553527543
+            },
+            {
+              "attribute": "Comfort Features",
+              "coefficient": 0.2621817082890222
+            }
+          ]
+        },
+        {
+          "name": "PC2",
+          "terms": [
+            {
+              "attribute": "Fuel Type",
+              "coefficient": 0.1343734882065214
+            },
+            {
+              "attribute": "Transmission Type",
+              "coefficient": -0.32424786478136824
+            },
+            {
+              "attribute": "Price",
+              "coefficient": 0.7798269010658592
+            },
+            {
+              "attribute": "Mileage",
+              "coefficient": -0.06606326867005723
+            },
+            {
+              "attribute": "Bootspace",
+              "coefficient": -0.20395379131980979
+            },
+            {
+              "attribute": "Safety",
+              "coefficient": -0.2062952760045696
+            },
+            {
+              "attribute": "Comfort Features",
+              "coefficient": 0.4244500522594579
+            }
+          ]
+        },
+        {
+          "name": "PC3",
+          "terms": [
+            {
+              "attribute": "Fuel Type",
+              "coefficient": -0.35020186285758986
+            },
+            {
+              "attribute": "Transmission Type",
+              "coefficient": 0.042068407281398115
+            },
+            {
+              "attribute": "Price",
+              "coefficient": -0.007224490089829608
+            },
+            {
+              "attribute": "Mileage",
+              "coefficient": 0.1380636723126617
+            },
+            {
+              "attribute": "Bootspace",
+              "coefficient": 0.7601419928604253
+            },
+            {
+              "attribute": "Safety",
+              "coefficient": -0.03332337230091854
+            },
+            {
+              "attribute": "Comfort Features",
+              "coefficient": 0.5268290396694546
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "raw_perceptual": [
+    {
+      "brand": "Kia",
+      "scores": [
+        2.0,
+        2.0,
+        1.0,
+        1.0,
+        8.0,
+        6.0,
+        2.0
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "scores": [
+        1.0,
+        9.0,
+        2.0,
+        9.0,
+        10.0,
+        5.0,
+        7.0
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "scores": [
+        5.0,
+        2.0,
+        4.0,
+        4.0,
+        5.0,
+        3.0,
+        2.0
+      ]
+    },
+    {
+      "brand": "Honda",
+      "scores": [
+        4.0,
+        10.0,
+        4.0,
+        9.0,
+        1.0,
+        4.0,
+        6.0
+      ]
+    },
+    {
+      "brand": "Tata",
+      "scores": [
+        4.0,
+        7.0,
+        9.0,
+        7.0,
+        3.0,
+        6.0,
+        6.0
+      ]
+    },
+    {
+      "brand": "Mahindra",
+      "scores": [
+        3.0,
+        1.0,
+        10.0,
+        4.0,
+        7.0,
+        2.0,
+        10.0
+      ]
+    }
+  ],
+  "attribute_names": [
+    "Fuel Type",
+    "Transmission Type",
+    "Price",
+    "Mileage",
+    "Bootspace",
+    "Safety",
+    "Comfort Features"
+  ],
+  "conjoint_insights": {
+    "part_worth_utilities": {
+      "Baseline_Intercept": 4.914965986394558,
+      "Fuel Type_Medium": 0.3768707482993201,
+      "Transmission Type_Low": 0.16802721088435382,
+      "Transmission Type_Medium": 0.20068027210884387,
+      "Price_Low": 0.02721088435374102,
+      "Mileage_Low": 0.16802721088435382,
+      "Mileage_Medium": 0.20068027210884387,
+      "Bootspace_Low": 0.6258503401360533,
+      "Bootspace_Medium": 0.14897959183673518,
+      "Safety_Medium": -0.574149659863945,
+      "Comfort Features_Low": 0.39591836734693886,
+      "Comfort Features_Medium": -0.16802721088435393
+    },
+    "relative_importance": {
+      "Fuel Type": 14.66772570823407,
+      "Transmission Type": 7.810431559438724,
+      "Price": 1.0590415673815017,
+      "Mileage": 7.810431559438724,
+      "Bootspace": 24.35795604977492,
+      "Safety": 22.34577707175005,
+      "Comfort Features": 21.948636483982014
+    },
+    "model_r2_accuracy": 0.05120296113510181,
+    "has_signal": true,
+    "message": ""
+  }
+}

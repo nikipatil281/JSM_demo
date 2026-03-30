@@ -6,6 +6,37 @@ import { CustomStudio } from './components/CustomStudio';
 import { Activity, ArrowLeft, FileSpreadsheet } from 'lucide-react';
 import './index.css';
 
+const EXAMPLE_PAGES = [
+  {
+    id: 'officestore',
+    pageNumber: 1,
+    totalPages: 2,
+    datasetName: 'OfficeStore',
+    datasetContext: 'Retail supply brands',
+    filePrefix: 'officestore',
+    heroEyebrow: 'Worked Example 1',
+    heroTitle: 'See one complete Joint Space Map workflow first',
+    heroDescription:
+      'This page uses the ready-made OfficeStore sample dataset. We start with the two CSV inputs, show what each one means, and then preview the perceptual map and Joint Space Map generated from that same data.',
+    switchActionLabel: 'Next Example',
+    switchActionText: 'Go to the Compact SUV example',
+  },
+  {
+    id: 'compact-suv',
+    pageNumber: 2,
+    totalPages: 2,
+    datasetName: 'Compact SUV',
+    datasetContext: 'Automotive brand comparison',
+    filePrefix: 'compact-suv',
+    heroEyebrow: 'Worked Example 2',
+    heroTitle: 'Now compare the same workflow on a different market',
+    heroDescription:
+      'This page uses the ready-made Compact SUV sample dataset. The same two-input workflow is applied to a different category so you can see how Joint Space Maps adapt across brands, attributes, and respondent preferences.',
+    switchActionLabel: 'Back To First Example',
+    switchActionText: 'Return to the OfficeStore example',
+  },
+];
+
 class ErrorBoundary extends React.Component {
   constructor(props) {
     super(props);
@@ -36,11 +67,20 @@ function App() {
   const [screen, setScreen] = useState(() => {
     return query.get('session') ? 'custom-studio' : 'landing';
   });
+  const [activeExampleIndex, setActiveExampleIndex] = useState(0);
   const [userRole, setUserRole] = useState(initialSessionId ? 'responder' : null);
   const [mapData, setMapData] = useState(null);
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState(null);
   const studioMode = userRole === 'respondant' ? 'professor' : 'student';
+  const activeExample = EXAMPLE_PAGES[activeExampleIndex];
+
+  const handleExampleChange = (nextIndex) => {
+    setActiveExampleIndex(nextIndex);
+    window.requestAnimationFrame(() => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  };
 
   const handleGenerateMap = async (perceptualFile, preferenceFile) => {
     setIsLoading(true);
@@ -156,8 +196,19 @@ function App() {
         </section>
       ) : screen === 'example' ? (
         <ExampleWalkthrough
+          example={activeExample}
           onUseCustomFramework={() => setScreen('custom-studio')}
           onUseSameAttributes={() => setScreen('studio')}
+          onNextExample={
+            activeExampleIndex < EXAMPLE_PAGES.length - 1
+              ? () => handleExampleChange(activeExampleIndex + 1)
+              : null
+          }
+          onPreviousExample={
+            activeExampleIndex > 0
+              ? () => handleExampleChange(activeExampleIndex - 1)
+              : null
+          }
         />
       ) : screen === 'custom-studio' ? (
         <CustomStudio

@@ -246,6 +246,34 @@ h1, h2, h3, h4, p { margin: 0 0 1rem 0; }
   margin-bottom: 0;
 }
 
+.example-dataset-chip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.example-dataset-chip .eyebrow {
+  margin-bottom: 0;
+}
+
+.example-dataset-chip__details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.example-dataset-chip__details strong {
+  font-size: 1.05rem;
+  color: var(--text-primary);
+}
+
+.example-dataset-chip__details span {
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+}
+
 .example-steps {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -370,6 +398,38 @@ h1, h2, h3, h4, p { margin: 0 0 1rem 0; }
   display: flex;
   justify-content: center;
   padding-bottom: 1rem;
+}
+
+.example-switch-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.example-switch-copy {
+  max-width: 40rem;
+}
+
+.example-switch-copy h3 {
+  margin-bottom: 0.5rem;
+}
+
+.example-switch-copy p {
+  margin: 0;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.example-switch-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  white-space: nowrap;
+}
+
+.example-switch-button.is-reverse {
+  flex-direction: row;
 }
 
 .choice-grid {
@@ -515,6 +575,16 @@ h1, h2, h3, h4, p { margin: 0 0 1rem 0; }
   .choice-grid,
   .landing-role-grid {
     grid-template-columns: 1fr;
+  }
+
+  .example-switch-panel {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .example-switch-button {
+    justify-content: center;
   }
 
   .step-card {
